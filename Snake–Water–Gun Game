@@ -1,0 +1,54 @@
+Snake–Water–Gun Game 🎯
+The Snake–Water–Gun game is a fun and simple Python-based game inspired by the classic Rock–Paper–Scissors.
+Instead of Rock, Paper, and Scissors, the choices are:
+
+🐍 Snake – drinks water
+
+💧 Water – drowns gun
+
+🔫 Gun – shoots snake
+
+# going to create a snake water game
+import random as Tom
+
+cleo=["water","gun","snake"]
+trio=Tom.choice(cleo)
+
+#going to create a conditional statement
+inpu_t=input("enter your choice from water,snake,gun::____---------:-")
+#implies conditional statement
+if(inpu_t==trio):
+    print(inpu_t)
+    print(trio)
+    print("there is a tie between game")
+#writing condition for snake  input and  different output
+elif(inpu_t=="snake" and trio=="gun"):
+    print(inpu_t)
+    print(trio)
+    print("you loss the game ")
+elif(inpu_t=="snake" and trio=="water"):
+    print(inpu_t)
+    print(trio)
+    print("you win the game ")
+#writing condition fro gun  input and  different output
+elif(inpu_t=="gun" and trio=="water"):
+    print(inpu_t)
+    print(trio)
+    print("you loss the game ")
+elif(inpu_t=="gun" and trio=="snake"):
+    print(inpu_t)
+    print(trio)
+    print("you win the game ")
+#writing condition fro water  input and  different output   
+elif(inpu_t=="water" and trio=="snake"):
+    print(inpu_t)
+    print(trio)
+    print("you loss the game ")
+elif(inpu_t=="water" and trio=="gun"):
+    print(inpu_t)
+    print(trio)
+    print("you loss the game ")    
+else:
+    print("hello bhai bhut khel liye game ab chalo ghar jao")
+
+
